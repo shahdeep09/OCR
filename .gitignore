@@ -46,3 +46,9 @@ Thumbs.db
 .pytest_cache/
 .coverage
 htmlcov/
+
+# --- Local-only files (repo is public; never auto-sync these) ---
+.claude/
+~$*
+*.docx
+*.xlsx
